@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "1. Take the pot off the heat and do not stir. "
-    "2. Spoon the pale top layer into a bowl, leaving the scorched bottom behind. "
-    "3. Cover the bowl with a towel for five minutes, then fluff gently and serve."
+    "1. Off the heat, lid on, never stir — stirring drags the scorch upward. "
+    "2. Spoon only the pale top layer into a warm bowl, leaving every browned grain behind. "
+    "3. Lay a bread slice on top, cover 5 minutes to soak up smoke, then fluff gently."
 )
 
 
